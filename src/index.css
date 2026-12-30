@@ -1,9 +1,12 @@
 @import "tailwindcss";
 
-
 html,
 body {
-    @apply font-iranYekan;
+  @apply font-iranYekan;
+}
+
+body {
+    @apply bg-zinc-950;
 }
 
 @font-face {
