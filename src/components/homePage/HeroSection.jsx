@@ -6,7 +6,7 @@ import programmingLottie from "../../assets/lotties/ProgrammingComputer.json";
 const HeroSection = () => {
   return (
     <section className="flex flex-col-reverse md:flex-row items-center justify-between">
-      <div className="w-full md:w-1/2 space-y-4 md:space-y-5 -mt-24 md:mt-20 text-center sm:text-right">
+      <div className="w-full md:w-1/2 space-y-4 md:space-y-5 -mt-14 sm:-mt-20 md:mt-20 text-center sm:text-right">
         <h1 className="text-white font-extrabold text-3xl text-center md:text-right lg:text-5xl">
           دنیای کد
         </h1>
