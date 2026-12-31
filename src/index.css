@@ -4,7 +4,9 @@ html,
 body {
   @apply font-iranYekan;
 }
-
+html {
+  @apply overflow-x-hidden;
+}
 body {
     @apply bg-zinc-950;
 }

@@ -1,9 +1,10 @@
 import Layout from "./layout/Layout";
+import HomePage from "./pages/HomePage";
 
 const App = () => {
   return (
     <Layout>
-      <h1>پروژه وبلاگ</h1>
+      <HomePage />
     </Layout>
   );
 };
